@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品列表</title>
+</head>
+<body>
+    <h2>以下是目前本店販售的商品列表</h2>
+    <hr />
+    <table width=600 border=1 bgcolor="#ffffcc">
+        <tr>
+            <td>品名</td>
+            <td>售價</td>
+            <td>庫存量</td>
+        </tr>
+        {% for p in all_products %}
+        <tr>
+            <td><a href="/list/{{ p.sku }}/">{{ p.name }}</a></td>
+            <td>{{ p.price }}</td>
+            <td>{{ p.qty }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

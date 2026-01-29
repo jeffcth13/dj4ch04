@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ p.name }}</title>
+</head>
+<body>
+    <h2>{{ p.name }}</h2>
+    <hr />
+    <table width=400 border=1 bgcolor="#ffffcc">
+        <tr><td>品項編號</td><td>{{ p.sku }}</td></tr>
+        <tr><td>品項名稱</td><td>{{ p.name }}</td></tr>
+        <tr><td>二手售價</td><td>{{ p.price }}</td></tr>
+        <tr><td>庫存數量</td><td>{{ p.qty }}</td></tr>
+    </table>
+    <a href="/list">回到列表</a>
+</body>
+</html>
